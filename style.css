@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Shrikhand&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: url("img/fundo.png") no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+}
+h1{
+    font-family: shrikhand;
+    color: aliceblue;
+    font-size: 50px;
+    margin: 50px 140px;
+}
+p{
+    font-family: raleway;
+    color: aliceblue;
+    margin: 60px 140px;
+    font-size: 28px;
+}
+img{
+    width: 450px;
+    border-radius: 25px;
+    border: 5px solid #ffffff;
+    display: block;
+    margin: 60px 140px;
+}
+.titulo-destaque{
+    display: block;
+}
+.apresentacao{
+    display: flex;
+}
+.apresentcao-links{
+    margin: 80px 140px;
+    display: flex;
+    gap: 40px;
+}
+.apresentacao-links-link{
+    width: 200px;
+    background-color: #ffffff;
+    padding: 20px 6px;
+    text-align: center;
+    border-radius: 30px;
+    color: #431043;
+    font-family: raleway, sans-serif;
+    font-size: 15px;
+    font-weight: 600px;
+    text-decoration: none;
+}
+.apresentacao-links-link:hover{
+    text-decoration: underline;
+}
+
+
+
